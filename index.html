@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Website</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/270cab7251.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <!-----nav tab--->
+            <nav>
+                <img src="profile.jpg" alt="my fun picture">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#Services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-text">
+                <p>Software Engineer</p>
+                <h1> Hi, I'm <span>Brian</span> Kiriama.<br>A Full-Stack Software Engineer</h1>
+            </div>
+        </div>
+
+    </div>
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="./pic/profile.jpg" alt="my fun Picture">
+                </div>
+                <div class="about-col-2">
+                    <h1>About Me</h1>
+                    <p>Hi there, I'm Brian Kiriama!
+
+                        As a software engineer deeply passionate about creating innovative solutions, I solve modern-day
+                        problems, by turning code into gold!. From developing scalable applications to exploring
+                        cutting-edge technologies, I thrive on turning ideas into reality.
+
+                        Beyond the screen, I find joy in exploring the world through travelling and photography, capturing moments
+                        that reflect the beauty of diversity and culture. Travelling is my creative escape,
+                        allowing me to connect with nature and appriciate the world.
+
+                        My goal? To build tech solutions that make a meaningful impact and bridge gaps in our digital
+                        landscape. Let's connect and explore the endless possibilities together.</p></p>
+                         <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <div class="tab-links" onclick="opentab('experience')">Experience</div>
+                        <div class="tab-links" onclick="opentab('education')">Education</div>
+                    </div>
+
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Software Engineer</span>
+                                <br><i class="fa-brands fa-html5"></i> Html
+                                <br><i class="fa-brands fa-js"></i> JavaScript
+                                <br><i class="fa-brands fa-css"></i> css
+
+                            </li>
+                        </ul>
+                    </div>
+                     <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>March 2025 - present</span><br>Senior Software Engineer at universal Events Ltd.</li>
+                            <li><span>Nov 2024 - March 2025</span><br>Electric Vehicle Engineer Safi EV Ltd.
+                            </li>
+
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><br>Moringa School<br>Diploma in Software Engineering</li>
+                            <li><br>Filamujuani<br>certificate in Videography and Photography</li>
+                            <li><br>University Of Nairobi<br>Bachelor of Science Physics (Applied Electronic and microprocessors)</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div id="Services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-globe"></i>
+                    <h2>Web Development</h2>
+                    <p>
+                        I offer comprehensive web app development services, including front-end and back-end
+                        development, full-stack solutions, DevOps, deployment, and maintenance, ensuring responsive,
+                        scalable, and secure applications tailored to your needs.
+                    </p>
+                </div>
+                <div>
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <h2>Responsive Web Design</h2>
+                    <p>
+                        I specialize in user experience (UX) design services with a focus on responsive web design
+                        principles. I craft intuitive and engaging experiences that adapt seamlessly across devices,
+                        optimizing user satisfaction and product usability.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+                <div id="contact">
+                    <div class="row">
+                        <div class="contact-left">
+                            <h1 style="margin-left: 60px;" class="sub-title">Contact Me</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i>bryankiriama@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i>+254798163152  /+250794917889</p>
+                    <div style="margin-left: 30px;" class="social-icons">
+                        <a href=""><i class="fa-brands fa-facebook"></i></a>
+                        <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href=""><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/bryan-kiriama-b172ba27a/"><i
+                                class="fa-brands fa-linkedin"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+                </div>
+                <div class="copyright">
+                        <p>Copyright <i class="fa-solid fa-copyright"></i> Brian Kiriama.</p>
+                    </div>
+                <script>
+                     var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        function opentab(tabname) {
+            for (tablink of tablinks) {
+                tablink.classList.remove("active-link");
+            }
+            for (tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab")
+        }
+                </script>
+                <script>
+                    var sidemenu = document.getElementById("sidemenu");
+
+        function openmenu() {
+            sidemenu.style.right = "0"
+        }
+
+        function closemenu() {
+            sidemenu.style.right = "-200px"
+        }
+                </script>
+</body>
+
+</html>
